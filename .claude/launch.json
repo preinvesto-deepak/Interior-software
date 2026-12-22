@@ -6,6 +6,20 @@
       "runtimeExecutable": "npm",
       "runtimeArgs": ["run", "dev"],
       "port": 5173
+    },
+    {
+      "name": "preinvesto-website",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "C:/Users/Kneel/source/repos/preinvesto-launchpad-fresh", "run", "dev"],
+      "port": 5173,
+      "autoPort": false
+    },
+    {
+      "name": "preinvesto-api",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "C:/Users/Kneel/source/repos/preinvesto-launchpad-fresh/server", "run", "start"],
+      "port": 3001,
+      "autoPort": false
     }
   ]
 }
